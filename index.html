@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Brief: The Current State of In-Space Manufacturing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Research Brief</p>
+      <h1>The Current State of In-Space Manufacturing</h1>
+      <p class="dek">
+        In-space manufacturing has moved beyond a single ISS proof-of-concept into a broader technology stack:
+        flight-proven polymer printing, credible metal-process demonstrations under microgravity analogs,
+        aggressive work on vacuum-capable high-performance polymers, and emerging biomanufacturing and
+        regolith-utilization pathways. The field is no longer asking whether manufacturing in orbit is possible,
+        but which processes can reach operational reliability, quality assurance, and economic relevance first.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-card">
+          <span class="meta-label">Topic</span>
+          <span class="meta-value">In-space manufacturing</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Format</span>
+          <span class="meta-value">1-page professional brief</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Research workflow</span>
+          <span class="meta-value">Semantic Scholar discovery, citation chaining, publisher/DOI verification</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="content-grid">
+      <section class="panel">
+        <h2>Bottom Line</h2>
+        <p>
+          The strongest evidence today supports <strong>polymer additive manufacturing</strong> as the most mature
+          in-space production capability. Zero-g and ISS demonstrations have shown that fused-filament fabrication can
+          reliably produce usable parts and that gravitational changes alter print behavior but do not preclude production
+          itself.<sup><a href="#ref-prater">1</a>, <a href="#ref-cowley">2</a></sup>
+        </p>
+        <p>
+          The frontier has shifted toward <strong>higher-value materials and harsher operating environments</strong>:
+          vacuum-capable PEEK systems, metal powder-bed concepts for microgravity, and composite structures intended for
+          large orbital infrastructure.<sup><a href="#ref-hoffmann">3</a>, <a href="#ref-zocca">4</a>, <a href="#ref-wang">5</a>, <a href="#ref-rahman">6</a></sup>
+        </p>
+        <p>
+          Near term, the most credible use cases are <strong>spares, tools, brackets, thermal/mechanical polymer parts,
+          and small structural subassemblies</strong>. Longer-term ambitions such as orbital factories, large antennas,
+          metal replacement parts, and habitat-scale construction remain promising but are still constrained by feedstock
+          logistics, closed-loop recycling, process monitoring, and certification.
+        </p>
+      </section>
+
+      <section class="panel accent">
+        <h2>What The Literature Says</h2>
+        <ul class="signal-list">
+          <li>
+            <strong>Operational proof exists.</strong> The Zero-G technology demonstration mission established that
+            3D printing in orbit can produce parts with meaningful comparison data against terrestrial controls,
+            making ISAM a real flight capability rather than a lab curiosity.<sup><a href="#ref-prater">1</a></sup>
+          </li>
+          <li>
+            <strong>Process physics matter.</strong> Variable-gravity testing shows deposition behavior, bead shape,
+            and defects change with gravity level, which means future systems need process windows tuned for the target
+            environment rather than direct copies of Earth-based printers.<sup><a href="#ref-cowley">2</a></sup>
+          </li>
+          <li>
+            <strong>The field is diversifying.</strong> Recent reviews describe a pipeline spanning polymers, metals,
+            regolith-derived feedstocks, electronics repair, food printing, and bioprinting rather than a single AM
+            modality.<sup><a href="#ref-hoffmann">3</a>, <a href="#ref-mao">7</a></sup>
+          </li>
+          <li>
+            <strong>Metal manufacturing is progressing, but not flight-ready.</strong> Microgravity-compatible powder
+            handling has been experimentally demonstrated, including fabrication of a metallic wrench during parabolic
+            flight, but repeatability, safety, and quality assurance remain open challenges.<sup><a href="#ref-zocca">4</a></sup>
+          </li>
+          <li>
+            <strong>Vacuum-native polymers are a major current theme.</strong> New work on PEEK and composite thermoplastics
+            suggests the community is increasingly designing processes for vacuum as a feature, not a constraint, which is
+            important for orbital manufacturing architectures beyond pressurized ISS-like environments.<sup><a href="#ref-wang">5</a>, <a href="#ref-vatandas">8</a></sup>
+          </li>
+          <li>
+            <strong>ISRU remains strategically important.</strong> Regolith printing studies continue to support the idea
+            that lunar or Martian construction may become economically compelling only when local materials displace Earth-launched
+            mass.<sup><a href="#ref-goulas">9</a></sup>
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Assessment Of The Current State</h2>
+        <div class="status-grid">
+          <article>
+            <h3>Mature Enough For Early Operations</h3>
+            <p>Polymer extrusion for tools, fixtures, spares, and low-criticality components in crewed platforms.</p>
+          </article>
+          <article>
+            <h3>Advancing Quickly</h3>
+            <p>Vacuum printing of engineering thermoplastics, thermoset/composite concepts, and automated part recycling loops.</p>
+          </article>
+          <article>
+            <h3>Still Experimental</h3>
+            <p>Metal AM in microgravity, orbital semiconductor/material processing, and biomanufacturing outside tightly controlled demos.</p>
+          </article>
+          <article>
+            <h3>Key Bottlenecks</h3>
+            <p>Feedstock qualification, in-process sensing, certification standards, contamination control, and end-to-end business cases.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Implications</h2>
+        <p>
+          The literature points to a pragmatic conclusion: in-space manufacturing is becoming a
+          <strong>mission-enabling logistics technology</strong> before it becomes a full industrial economy.
+          The next five years are likely to be defined less by spectacular one-off demos and more by whether providers can
+          show dependable part quality, closed-loop material handling, and integration into real mission operations.
+          If those barriers are crossed, the payoff is substantial: lower launch mass, faster repair cycles, greater design
+          freedom, and eventually the ability to build structures too large or too fragile to launch from Earth in one piece.
+        </p>
+      </section>
+
+      <section class="panel references">
+        <h2>Selected Verified Papers</h2>
+        <ol>
+          <li id="ref-prater">
+            Prater, T. J., Bean, Q. A., Beshears, R. D., Rolin, T. D., Werkheiser, N. J., Ordonez, E. A., Ryan, R. M., &amp; Ledbetter, F. E. III.
+            <em>3D Printing in Zero G Technology Demonstration Mission: complete experimental results and summary of related material modeling efforts.</em>
+            <span>The International Journal of Advanced Manufacturing Technology, 2019.</span>
+            <a href="https://doi.org/10.1007/s00170-018-2827-7">DOI: 10.1007/s00170-018-2827-7</a>
+          </li>
+          <li id="ref-cowley">
+            Cowley, A., Perrin, J., Meurisse, A., Micallef, A., Fateri, M., Rinaldo, L., Bamsey, N., &amp; Sperl, M.
+            <em>Effects of variable gravity conditions on additive manufacture by fused filament fabrication using polylactic acid thermoplastic filament.</em>
+            <span>Additive Manufacturing, 2019.</span>
+            <a href="https://doi.org/10.1016/j.addma.2019.06.018">DOI: 10.1016/j.addma.2019.06.018</a>
+          </li>
+          <li id="ref-hoffmann">
+            Hoffmann, M., &amp; Elwany, A.
+            <em>In-Space Additive Manufacturing: A Review.</em>
+            <span>Journal of Manufacturing Science and Engineering, 2023.</span>
+            <a href="https://doi.org/10.1115/1.4055603">DOI: 10.1115/1.4055603</a>
+          </li>
+          <li id="ref-zocca">
+            Zocca, A., Lüchtenborg, J., Mühler, T., Wilbig, J., Mohr, G., Villatte, T., Léonard, F., Nolze, G., Sparenberg, M., Melcher, J., Hilgenberg, K., &amp; Günster, J.
+            <em>Enabling the 3D Printing of Metal Components in µ-Gravity.</em>
+            <span>Advanced Materials Technologies, 2019.</span>
+            <a href="https://doi.org/10.1002/admt.201900506">DOI: 10.1002/admt.201900506</a>
+          </li>
+          <li id="ref-wang">
+            Wang, J., Chen, Y., Shan, Z., Fan, C., Song, W., Zheng, J., &amp; Lu, F.
+            <em>Vacuum additive manufacturing of polyether ether ketone: Prediction of mechanical properties and forming mechanism.</em>
+            <span>Additive Manufacturing, 2025.</span>
+            <a href="https://doi.org/10.1016/j.addma.2025.104820">DOI: 10.1016/j.addma.2025.104820</a>
+          </li>
+          <li id="ref-rahman">
+            Rahman, M. A., &amp; Baur, J. W.
+            <em>In-space manufacturing of thermoset composite structures: A short review.</em>
+            <span>Journal of Intelligent Material Systems and Structures, 2025.</span>
+            <a href="https://doi.org/10.1177/1045389X251328189">DOI: 10.1177/1045389X251328189</a>
+          </li>
+          <li id="ref-mao">
+            Mao, M., Meng, Z., Huang, X., Zhu, H., Wang, L., Tian, X., He, J., Li, D., &amp; Lu, B.
+            <em>3D printing in space: from mechanical structures to living tissues.</em>
+            <span>International Journal of Extreme Manufacturing, 2024.</span>
+            <a href="https://doi.org/10.1088/2631-7990/ad23ef">DOI: 10.1088/2631-7990/ad23ef</a>
+          </li>
+          <li id="ref-vatandas">
+            Vatandaş, B. B., &amp; Gümrük, R.
+            <em>Additive manufacturing and mechanical performance of short fiber reinforced PEEK (polyether ether ketone) thermoplastic composites in a vacuum environment.</em>
+            <span>The International Journal of Advanced Manufacturing Technology, 2024.</span>
+            <a href="https://doi.org/10.1007/s00170-024-14209-z">DOI: 10.1007/s00170-024-14209-z</a>
+          </li>
+          <li id="ref-goulas">
+            Goulas, A., Binner, J. G. P., Harris, R. A., &amp; Friel, R. J.
+            <em>Assessing extraterrestrial regolith material simulants for in-situ resource utilisation based 3D printing.</em>
+            <span>Applied Materials Today, 2017.</span>
+            <a href="https://doi.org/10.1016/j.apmt.2016.11.004">DOI: 10.1016/j.apmt.2016.11.004</a>
+          </li>
+          <li id="ref-parfenov">
+            Parfenov, V. A., Khesuani, Y. D., Petrov, S. V., Karalkin, P. A., Koudan, E. V., Nezhurina, E. K., Pereira, F. D. A. S., Krokhmal, A. A., Gryadunova, A. A., Bulanova, E. A., Vakhrushev, I. V., Babichenko, I. I., Kasyanov, V., Petrov, O. F., Vasiliev, M. M., Brakke, K., Belousov, S. I., Grigoriev, T. E., Osidak, E. O., Rossiyskaya, E. I., Buravkova, L. B., Kononenko, O. D., Demirci, U., &amp; Mironov, V. A.
+            <em>Magnetic levitational bioassembly of 3D tissue construct in space.</em>
+            <span>Science Advances, 2020.</span>
+            <a href="https://doi.org/10.1126/sciadv.aba4174">DOI: 10.1126/sciadv.aba4174</a>
+          </li>
+        </ol>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
